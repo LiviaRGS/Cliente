@@ -1,0 +1,7 @@
+draw_self()
+draw_set_halign(fa_center)
+draw_set_valign(fa_middle)
+draw_text(x+sprite_width/2,sprite_height+48,string(playerok+otherok)+"/2")
+draw_text(x+sprite_width/2,sprite_height+64,cd)
+draw_set_halign(fa_left)
+draw_set_valign(fa_top)
